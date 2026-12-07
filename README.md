@@ -93,4 +93,4 @@ Windows and Linux are one Qt code base: screens, QML and texts are shared, and t
 <sub>Watch. Listen. Belong.</sub>
 </div>
 
-<!-- Katsodi monorepo: org-profile/, published as README.md of katsodi-app/katsodi (the project overview). Obsidian vault index: [[docs/Home]] -->
+<!-- Katsodi monorepo: org-profile/, published to katsodi-app/.github as profile/README.md (the organization page) and README.md. Obsidian vault index: [[docs/Home]] -->
