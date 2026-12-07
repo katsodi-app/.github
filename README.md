@@ -60,9 +60,11 @@ One account works everywhere. The website is also the server: the apps call its 
 | --- | --- | --- | --- |
 | Web and server | [katsodi-web](https://github.com/katsodi-app/katsodi-web) | Next.js 16, React 19, TypeScript, Supabase, LiveKit | [katsodi.watch](https://katsodi.watch) |
 | Windows | [katsodi-desktop](https://github.com/katsodi-app/katsodi-desktop) | C++20, Qt 6 Quick, LiveKit, WebView2 | [Katsodi-Setup.exe](https://github.com/katsodi-app/katsodi-desktop/releases/latest) |
-| Linux | [katsodi-linux](https://github.com/katsodi-app/katsodi-linux) | C++20, Qt 6 Quick, Wayland and X11 | [AppImage](https://github.com/katsodi-app/katsodi-linux/releases/latest) |
-| Android | [katsodi-mobile-android](https://github.com/katsodi-app/katsodi-mobile-android) | Kotlin, Jetpack Compose, LiveKit | [Katsodi.apk](https://github.com/katsodi-app/katsodi-mobile-android/releases/latest) |
+| Linux | [katsodi-linux](https://github.com/katsodi-app/katsodi-linux) | C++20, Qt 6 Quick, Wayland and X11 | [AppImage](https://github.com/katsodi-app/katsodi-linux/releases/latest) (beta) |
+| Android | [katsodi-mobile-android](https://github.com/katsodi-app/katsodi-mobile-android) | Kotlin, Jetpack Compose, LiveKit | [Katsodi.apk](https://github.com/katsodi-app/katsodi-mobile-android/releases/latest) (beta) |
 | iOS | — | Swift, SwiftUI | in development |
+
+The Linux and Android apps are in active development, so their downloads are beta tests.
 
 Windows and Linux are one Qt code base: screens, QML and texts are shared, and the differences between systems sit behind platform interfaces. Interface texts for every app come from the website's single dictionary, so a string is translated once.
 
